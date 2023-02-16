@@ -11,3 +11,4 @@ This class gets the course information such as course_id, name, credit, and prer
 Courses src
 
 [Courses ](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Courses.java)
+
