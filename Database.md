@@ -1,6 +1,6 @@
 We connected the database to MySQL server and created the student table, course table, course enrollment table, and admin table. 
 
-* Primary Keys:
+ Primary Keys:
 * Student table - account, password
 * Course table - ID
 * Course enrollment- Courseid and studentid 
