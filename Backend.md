@@ -36,3 +36,5 @@ The Student class is a subclass of the User class, with detailed attributes spec
 ### Students
 Students class stores an ArrayList of Student objects, showing a collection of students in a system. Again, this class uses the singleton design to ensure only one instance of the class exists. Class provides a getStudents() method to access the list of students. The students class enables the management of student users in a system, providing ways to access and/or modify a list of students.
 [Students](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Students.java)
+
+### User
