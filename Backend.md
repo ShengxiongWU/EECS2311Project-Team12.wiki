@@ -13,3 +13,7 @@ The Courses class is a *singleton* class that contains a list of all available c
 
 [Courses](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Courses.java)
 
+### Enrollment:
+The Enrollment class represents a student's enrollment in each course, with implications including the enrolled courses, the student taking the course, the status of the enrollment, the term in which the course is taken, and the mark received for the course. The class has a constructor to initialize these details, as well as simple getter and setter methods to access and modify the details of the enrollment.
+
+[Enrollment ](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Enrollment.java)
