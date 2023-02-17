@@ -6,10 +6,10 @@ The Admin class extends the user class and represents an administrator user with
 ### Course:
 This class gets the course information such as course_id, name, credit, and prerequisites.
 
-[Course source file](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Course.java)
+[Course](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Course.java)
 
 ### Courses:
 The Courses class is a *singleton* class that contains a list of all available courses. The list includes 8 courses, each represented by a Course object with its own unique course id, name, credit, and prerequisite courses. The class provides a single method to get the list of all courses.
 
-[Courses ](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Courses.java)
+[Courses](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Courses.java)
 
