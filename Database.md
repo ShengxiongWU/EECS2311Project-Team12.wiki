@@ -4,7 +4,7 @@ The DB class uses the DriverManager class to connect to a MySQL database by prov
  ### Primary Keys:
 * Student table - account, password
 * Course table - ID
-* Course enrollment- Courseid and studentid 
+* Course enrollment- CourseId and studentId 
 * Admin table- account and password
 
 ### Attributes:
