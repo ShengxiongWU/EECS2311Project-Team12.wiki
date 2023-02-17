@@ -38,3 +38,12 @@ Students class stores an ArrayList of Student objects, showing a collection of s
 [Students](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Students.java)
 
 ### User
+The User class has three private components; ID, Account, and Password. It also has a constructor that initializes these components when a new user object is created. Additionally, the class has simple getter and setter methods. 
+
+[User](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/User.java)
+
+### Users
+The Users class manages a list of User objects. It uses the Singleton design. The Users class has a private constructor that initializes the Users ArrayList when a new instance of the class is created. The class also provides a getUsers() method that returns the list of User objects. This class is useful for our application since it requires managing a list of users, as it provides an efficient way to store and get User objects.
+
+[Users](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Users.java)
+
