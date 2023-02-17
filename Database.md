@@ -1,13 +1,13 @@
 We connected the database to the MySQL server and created the student table, course table, course enrollment table, and admin table. 
 The DB class uses the DriverManager class to connect to a MySQL database by providing the database URL, User, and Password. Then it creates four tables; students, courses, course_enrollment, and admins.
  
- ### Primary Keys:
+ ### Primary Keys
 * Student table - account, password
 * Course table - ID
 * Course enrollment- CourseId and studentId 
 * Admin table- account and password
 
-### Attributes:
+### Attributes
 
 1. url: a string that stores the URL of the database
 2. user: a string that stores the username of the database
