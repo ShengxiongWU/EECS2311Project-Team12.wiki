@@ -45,5 +45,5 @@ This method retrieves information about a student with a given student ID from a
 ### getEnrolledCourses
 This method retrieves all the courses in which a particular student is enrolled. It takes a student ID as input and returns an ArrayList of ArrayLists, where each inner ArrayList represents a course and contains the course ID, name, student ID, status, term taken, and grade. The method executes an SQL query to retrieve the necessary data from the "course_enrollment" table in the database, creates an ArrayList of ArrayLists to store the records, and populates the list with the retrieved data.
 
-[Database](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/DB/DB.java)
+[Database](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/lib/src/main/java/DB/DB.java)
 
