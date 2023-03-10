@@ -1,7 +1,7 @@
 ### Admin 
 The Admin class extends the user class and represents an administrator user with an additional faculty. This class is used since certain users are granted administrative abilities, such as managing system settings, user accounts, or administrative tasks. The Admin class inherits from the user class, which represents a generic user with an ID, account name, and password. This allows the admin class to reuse common functionality from the user class which provides good design aspects. 
 
-[Admin](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/Iteration1Project/Student%20management%20system/src/Backend/Admin.java)
+[Admin][lib/src/main/java/Backend/Admin.java](lib/src/main/java/Backend/Admin.java)
 
 ### Course
 This class gets the course information such as course_id, name, credit, and prerequisites.
