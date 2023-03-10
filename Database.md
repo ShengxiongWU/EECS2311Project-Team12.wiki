@@ -1,4 +1,4 @@
-### Note: Change the username and password in DB.java to fit the Users information from their computer. 
+*** Note: Change the username and password in DB.java to fit the Users information from their computer. 
 
 We connected the database to the MySQL server and created the student table, course table, course enrollment table, and admin table. 
 The DB class uses the DriverManager class to connect to a MySQL database by providing the database URL, User, and Password. Then it creates four tables; students, courses, course_enrollment, and admins.
