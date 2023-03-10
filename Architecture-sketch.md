@@ -1,4 +1,5 @@
 Architecture Sketch tells the viewer about the project and how different components communicate to solve the problem. The sketch reflects the technique that the whole group is going to follow for this project.
+
 Update: No change to the design
 
 
