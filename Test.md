@@ -14,4 +14,16 @@ This is a JUnit test for Students class, which is a class for managing a collect
 [StudentsTest](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/lib/src/test/java/TestCases/StudentsTest.java)
 
 ### DBtest
+DBtest is a test case class, which contains 4 test methods. 
+
+The first method initializes several objects, including Students, Enrollments, Courses, and an instance of a database class called DB.
+
+The second test method tests the registration of five students in the database and checks that the number of students is less than 10. 
+
+The third method tests the addition of a course to a student's enrollment history and checks that the number of enrolled courses for a specific student is not greater than 10. 
+
+The fourth method tests the removal of a course from a student's enrollment history.
+
+These test cases are designed to test different functionalities of the database class, including adding and dropping courses, registering students, and checking enrollment history. It ensures that these functions work as intended and that the data is correctly stored and retrieved from the appropriate database.
+
 [DBtest](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/lib/src/test/java/TestCases/DBtest.java)
