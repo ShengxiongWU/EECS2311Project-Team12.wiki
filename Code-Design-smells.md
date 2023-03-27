@@ -1,4 +1,6 @@
-## Dave reporting code/design smells for Admin user story: "admin information: Create an admin database for managing the school members’ information including their login information, academic records, and admin's personal information."
+## Dave reporting code/design smells for Admin user story: 
+
+"admin information: Create an admin database for managing the school members’ information including their login information, academic records, and admin's personal information."
 
 
 Smell 1: Non-descriptive column names
