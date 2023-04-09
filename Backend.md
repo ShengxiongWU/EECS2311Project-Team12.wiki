@@ -43,8 +43,7 @@ The User class has three private components; ID, Account, and Password. It also 
 
 [User](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/lib/src/main/java/Backend/User.java)
 
-### Users
-The Users class manages a list of User objects. It uses the Singleton design. The Users class has a private constructor that initializes the Users ArrayList when a new instance of the class is created. The class also provides a getUsers() method that returns the list of User objects. This class is useful for our application since it requires managing a list of users, as it provides an efficient way to store and get User objects.
+
 
 [Users](https://github.com/ShengxiongWU/EECS2311Project-Team12/blob/main/lib/src/main/java/Backend/Users.java)
 
